@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "bedrockminer",
+	"version": "${version}",
+	"name": "BedrockMiner",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/bedrockminer/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.franco_pensione.bedrockminer.BedrockMiner"
+		],
+		"fabric-datagen": [
+			"net.franco_pensione.bedrockminer.BedrockMinerDataGenerator"
+		],
+      "client": [
+        "net.franco_pensione.bedrockminer.BedrockMinerClient"
+      ]
+	},
+	"mixins": [
+		"bedrockminer.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

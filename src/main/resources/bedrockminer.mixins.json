@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "net.franco_pensione.bedrockminer.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"BedrockMinerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
